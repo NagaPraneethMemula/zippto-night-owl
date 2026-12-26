@@ -1,0 +1,6 @@
+-r requirements.txt
+duckdb
+scipy
+statsmodels
+reportlab
+matplotlib
