@@ -1,0 +1,9 @@
+issue,rows_affected,fix
+Duplicate order rows (same order_id),3702,Keep one row per order_id
+...of which an exact-match check would find,1133,Why exact matching is not enough
+City spelled a non-standard way (raw rows),102359,"Trim, lower-case, map 13 spellings to 4"
+Timestamps in UTC (legacy_pos rows),102224,Add 5h30m to get IST
+UTC rows whose night/day label flips on conversion,17710,Fixed by the IST conversion
+Test order rows (raw),917,Removed (after dedup: 900)
+"Refund rows, negative GMV (raw)",10128,Not orders: netted against the original order_id
+Cancelled rows (raw),8793,Excluded: never delivered
